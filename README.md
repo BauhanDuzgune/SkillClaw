@@ -624,3 +624,10 @@ See [LICENSE](./LICENSE) for details.
 本仓库资源仅供学习参考，请合理合规使用。
 使用中有疑问，可在 Issue 留言交流。
 感谢支持，欢迎 Star ⭐
+
+
+## 💬 Where to talk
+- Bug → Issues
+- Feature request / idea → Discussions
+## 📄 License
+MIT
